@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yathramithra – your travel friend</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Noto+Serif+Malayalam:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ STAGE 1: Yathramithra ============ -->
+<section id="splash" class="splash" aria-labelledby="brand">
+  <div class="splash-copy">
+    <p class="ml" lang="ml">യാത്രമിത്ര</p>
+    <h1 id="brand">Yathramithra</h1>
+    <p class="lede">Tell us where you want to go. We plan the days, watch the weather and stay with you on the road.</p>
+    <div class="cta-row">
+      <button class="btn btn-gold" data-go="register">Create account</button>
+      <button class="btn btn-ghost" data-go="login">Sign in</button>
+    </div>
+  </div>
+
+  <svg class="scene" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#14706a"/><stop offset="1" stop-color="#082b2e"/>
+      </linearGradient>
+      <g id="palm">
+        <path d="M0 0 C6 -90 -6 -170 10 -250" fill="none" stroke="#06201f" stroke-width="9" stroke-linecap="round"/>
+        <g stroke="#06201f" stroke-width="6" stroke-linecap="round" fill="none" transform="translate(10 -250)">
+          <path d="M0 0 Q 50 -34 105 -4"/><path d="M0 0 Q 36 -52 78 -48"/><path d="M0 0 Q -12 -58 -52 -62"/>
+          <path d="M0 0 Q -52 -30 -104 -2"/><path d="M0 0 Q -34 -8 -70 30"/><path d="M0 0 Q 34 -6 66 32"/>
+        </g>
+      </g>
+    </defs>
+    <circle cx="840" cy="310" r="96" fill="#d4a02e" opacity=".9"/>
+    <circle cx="840" cy="310" r="150" fill="#d4a02e" opacity=".12"/>
+    <path d="M0 360 C120 320 220 350 340 330 C470 305 560 350 700 335 C840 322 980 350 1200 318 L1200 440 L0 440Z" fill="#0d4a49" opacity=".85"/>
+    <rect y="400" width="1200" height="160" fill="url(#water)"/>
+    <g fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="2" stroke-linecap="round">
+      <path d="M40 440 q40 -10 80 0 t80 0 t80 0"/><path d="M520 470 q40 -10 80 0 t80 0 t80 0 t80 0"/>
+      <path d="M200 505 q50 -10 100 0 t100 0 t100 0"/><path d="M880 450 q40 -10 80 0 t80 0 t80 0"/>
+      <path d="M760 520 q50 -10 100 0 t100 0"/>
+    </g>
+    <use href="#palm" x="70" y="430"/><use href="#palm" x="150" y="420" transform="translate(0 0) scale(.8)" />
+    <use href="#palm" x="1110" y="430"/><use href="#palm" x="1040" y="425"/>
+    <!-- kettuvallam houseboat -->
+    <g id="boat" transform="translate(470 392)">
+      <path d="M0 40 H250 Q235 70 200 72 H50 Q15 70 0 40Z" fill="#0a2224"/>
+      <path d="M12 46 H238" stroke="#d4a02e" stroke-width="4"/>
+      <path d="M22 40 V4 Q125 -62 228 4 V40Z" fill="#1a3a33"/>
+      <path d="M22 4 Q125 -62 228 4" fill="none" stroke="#d4a02e" stroke-width="3"/>
+      <g stroke="#0a2224" stroke-opacity=".5" stroke-width="2"><path d="M60 -8 V40"/><path d="M95 -22 V40"/><path d="M130 -26 V40"/><path d="M165 -22 V40"/><path d="M200 -8 V40"/></g>
+      <rect x="104" y="14" width="42" height="24" rx="4" fill="#f3c65a"/>
+    </g>
+    <path class="route" d="M600 470 C700 520 820 520 900 470 S1040 400 1110 330" fill="none" stroke="#f3c65a" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 14" pathLength="100"/>
+    <g class="pins" fill="#f3c65a"><circle cx="900" cy="470" r="8"/><circle cx="1110" cy="330" r="10"/></g>
+  </svg>
+</section>
+
+<!-- ============ STAGES 2-5: account, verify, preferences ============ -->
+<div id="shell" class="shell" hidden>
+  <aside class="aside">
+    <a class="mark" href="#" data-go="splash" aria-label="Back to Yathramithra home"><span lang="ml">യാത്രമിത്ര</span> Yathramithra</a>
+    <div class="aside-copy">
+      <h2 id="aside-title">Welcome aboard.</h2>
+      <p id="aside-sub">One account keeps your plans, favourites and photos together.</p>
+    </div>
+    <svg class="aside-art" viewBox="0 0 400 160" aria-hidden="true" preserveAspectRatio="xMidYMax slice">
+      <g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2" stroke-linecap="round">
+        <path d="M0 60 q25 -8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/>
+        <path d="M0 100 q25 -8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/>
+        <path d="M0 140 q25 -8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/>
+      </g>
+      <path d="M20 130 C100 60 160 140 240 70 S350 40 380 20" fill="none" stroke="#f3c65a" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10"/>
+      <circle cx="20" cy="130" r="6" fill="#f3c65a"/><circle cx="380" cy="20" r="8" fill="#f3c65a"/>
+    </svg>
+  </aside>
+
+  <main class="panel">
+    <ol class="steps" id="steps" aria-label="Progress">
+      <li data-step="1"><span>1</span>Sign in</li>
+      <li data-step="2"><span>2</span>Verify</li>
+      <li data-step="3"><span>3</span>Account</li>
+      <li data-step="4"><span>4</span>Preferences</li>
+    </ol>
+
+    <!-- Sign in / Register -->
+    <form id="view-auth" data-view="auth" novalidate hidden>
+      <div class="seg" role="tablist" aria-label="Account mode">
+        <button type="button" role="tab" id="tab-register" data-mode="register">Create account</button>
+        <button type="button" role="tab" id="tab-login" data-mode="login">Sign in</button>
+      </div>
+      <h2 class="view-title" tabindex="-1" id="auth-title">Create your account</h2>
+
+      <label class="field reg-only"><span>Full name</span>
+        <input id="f-name" autocomplete="name" placeholder="Shikha Mariya Mony"></label>
+      <label class="field"><span>Email</span>
+        <input id="f-email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+      <label class="field"><span>Password</span>
+        <div class="pw">
+          <input id="f-pass" type="password" autocomplete="new-password" placeholder="At least 8 characters" required>
+          <button type="button" id="pw-toggle" class="pw-toggle" aria-label="Show password" aria-pressed="false">Show</button>
+        </div>
+      </label>
+      <div class="meter reg-only" aria-live="polite"><div class="meter-bar"><i id="meter-fill"></i></div><small id="meter-label">Use 8+ characters with letters and numbers.</small></div>
+
+      <label class="check reg-only">
+        <input type="checkbox" id="f-privacy">
+        <span>I agree that Yathramithra stores my name, email, trip plans, favourites and photos to run my account. I can delete them any time.</span>
+      </label>
+
+      <p class="msg" id="auth-msg" role="alert"></p>
+      <button class="btn btn-deep wide" id="auth-submit" type="submit">Create account</button>
+    </form>
+
+    <!-- OTP -->
+    <div id="view-otp" data-view="otp" hidden>
+      <h2 class="view-title" tabindex="-1">Enter your 6-digit code</h2>
+      <p class="sub">We sent it to <strong id="otp-email">your email</strong>. It works for 5 minutes.</p>
+      <div class="otp" id="otp" role="group" aria-label="One-time code">
+        <input inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="Digit 1">
+        <input inputmode="numeric" maxlength="1" aria-label="Digit 2">
+        <input inputmode="numeric" maxlength="1" aria-label="Digit 3">
+        <input inputmode="numeric" maxlength="1" aria-label="Digit 4">
+        <input inputmode="numeric" maxlength="1" aria-label="Digit 5">
+        <input inputmode="numeric" maxlength="1" aria-label="Digit 6">
+      </div>
+      <p class="msg" id="otp-msg" role="alert"></p>
+      <button class="btn btn-deep wide" id="otp-submit" type="button">Verify and continue</button>
+      <p class="resend"><button type="button" class="link" id="otp-resend">Send a new code</button> <span id="otp-timer"></span></p>
+      <p class="resend"><button type="button" class="link" id="otp-back">Use a different account</button></p>
+    </div>
+
+    <!-- Account -->
+    <div id="view-account" data-view="account" hidden>
+      <h2 class="view-title" tabindex="-1">Your account is ready</h2>
+      <div class="acct">
+        <div class="avatar" id="acct-avatar" aria-hidden="true">Y</div>
+        <div>
+          <p class="acct-name" id="acct-name">Traveller</p>
+          <p class="acct-mail" id="acct-mail"></p>
+        </div>
+        <span class="badge ok">Verified</span>
+      </div>
+      <ul class="facts">
+        <li>Sign-in needs your password and an email code.</li>
+        <li>Your plans, favourites, reviews and photos are saved to this account only.</li>
+        <li>Signing out ends your verified session on this device.</li>
+      </ul>
+      <button class="btn btn-deep wide" id="acct-continue" type="button">Plan a trip</button>
+      <p class="resend"><button type="button" class="link" id="acct-logout">Sign out</button></p>
+    </div>
+
+    <!-- Preferences -->
+    <form id="view-prefs" data-view="prefs" novalidate hidden>
+      <h2 class="view-title" tabindex="-1">Where are you headed?</h2>
+
+      <label class="field"><span>Destination</span>
+        <input id="p-dest" list="dest-list" placeholder="Munnar, Alleppey, Wayanad…" required autocomplete="off"></label>
+      <datalist id="dest-list">
+        <option>Munnar</option><option>Alleppey</option><option>Wayanad</option><option>Kochi</option>
+        <option>Varkala</option><option>Thekkady</option><option>Goa</option><option>Jaipur</option>
+        <option>Udaipur</option><option>Manali</option><option>Hampi</option><option>Pondicherry</option>
+      </datalist>
+
+      <div class="row2">
+        <div class="field"><span id="lbl-days">Days</span>
+          <div class="stepper" role="group" aria-labelledby="lbl-days">
+            <button type="button" data-step-for="days" data-delta="-1" aria-label="Fewer days">−</button>
+            <output id="out-days">3</output>
+            <button type="button" data-step-for="days" data-delta="1" aria-label="More days">+</button>
+          </div></div>
+        <div class="field"><span id="lbl-trav">Travellers</span>
+          <div class="stepper" role="group" aria-labelledby="lbl-trav">
+            <button type="button" data-step-for="travellers" data-delta="-1" aria-label="Fewer travellers">−</button>
+            <output id="out-trav">2</output>
+            <button type="button" data-step-for="travellers" data-delta="1" aria-label="More travellers">+</button>
+          </div></div>
+      </div>
+
+      <div class="field">
+        <span><label for="p-budget">Total budget</label> <b id="out-budget">₹25,000</b></span>
+        <input id="p-budget" type="range" min="2000" max="200000" step="1000" value="25000">
+        <small id="budget-hint"></small>
+      </div>
+
+      <fieldset class="field">
+        <legend>What do you enjoy?</legend>
+        <div class="chips" id="interests">
+          <button type="button" aria-pressed="false">Nature</button><button type="button" aria-pressed="false">Beaches</button>
+          <button type="button" aria-pressed="false">Heritage</button><button type="button" aria-pressed="false">Local food</button>
+          <button type="button" aria-pressed="false">Adventure</button><button type="button" aria-pressed="false">Spiritual</button>
+          <button type="button" aria-pressed="false">Wildlife</button><button type="button" aria-pressed="false">Shopping</button>
+          <button type="button" aria-pressed="false">Nightlife</button><button type="button" aria-pressed="false">Relaxing</button>
+        </div>
+      </fieldset>
+
+      <div class="row2">
+        <label class="field"><span>Start date</span><input id="p-date" type="date"></label>
+        <label class="field"><span>Food preference</span>
+          <select id="p-diet"><option value="">No preference</option><option>Vegetarian</option><option>Non-vegetarian</option><option>Vegan</option><option>Halal</option></select></label>
+      </div>
+
+      <fieldset class="field">
+        <legend>Pace</legend>
+        <div class="seg small" id="pace">
+          <button type="button" data-pace="relaxed" aria-pressed="false">Relaxed</button>
+          <button type="button" data-pace="balanced" aria-pressed="true">Balanced</button>
+          <button type="button" data-pace="packed" aria-pressed="false">Packed</button>
+        </div>
+      </fieldset>
+
+      <p class="msg" id="prefs-msg" role="alert"></p>
+      <button class="btn btn-gold wide" id="prefs-submit" type="submit">Plan my trip</button>
+      <div class="loading" id="loading" hidden aria-live="polite"><div class="spinner" aria-hidden="true"></div><p id="loading-text">Reading the forecast…</p></div>
+    </form>
+
+    <!-- Plan -->
+    <div id="view-plan" data-view="plan" hidden>
+      <h2 class="view-title" tabindex="-1" id="plan-title">Your plan</h2>
+      <p class="sub" id="plan-summary"></p>
+      <div class="plan-meta" id="plan-meta"></div>
+      <div id="plan-days"></div>
+      <p class="msg" id="plan-msg" role="status"></p>
+      <div class="cta-row left">
+        <button class="btn btn-deep" id="plan-reroute" type="button">Check weather and reroute</button>
+        <button class="btn btn-outline" id="plan-new" type="button">Plan another trip</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
